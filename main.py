@@ -226,7 +226,7 @@ def example_single_instance() -> None:
 
 
 if __name__ == "__main__":
-    example_single_instance()
+    # example_single_instance()
     # Para rodar a bateria de experimentos e jogar em CSV, descomente:
-    # run_experiment_suite()
+    run_experiment_suite()
 
